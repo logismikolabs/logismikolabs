@@ -1,0 +1,45 @@
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Logismiko Labs — Measured tools for shipping software." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/logismikolabs/mobile-engineering-standards"><img src="https://img.shields.io/badge/Mobile_Standards-0F766E?style=for-the-badge" alt="Mobile Engineering Standards" /></a>
+  <a href="https://github.com/logismikolabs/screencap"><img src="https://img.shields.io/badge/screencap-06B6D4?style=for-the-badge" alt="screencap" /></a>
+  <a href="mailto:logismikolabs@gmail.com"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Contact" /></a>
+</p>
+
+**Measured tools for shipping software.**  
+Logismiko Labs builds open-source engineering standards, CLI tools, and automation libraries designed for production verification—fast, measurable, and zero-fluff.
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/logismikolabs/mobile-engineering-standards">mobile-engineering-standards</a></h3>
+      <p><b>Small. Fast. Shipped.</b> Measurable production standards for Android and iOS apps: universal budgets, store rules (Play & App Store), and five stacks (Expo/RN, Capacitor, native Android, native iOS, Flutter).</p>
+      <p><code>Budgets</code> · <code>CI Gates</code> · <code>5 Stacks</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/logismikolabs/screencap">screencap</a></h3>
+      <p>Playwright-powered TypeScript library & CLI to auto-discover pages (link crawling, <code>sitemap.xml</code>, <code>robots.txt</code>) and capture screenshots across desktop, tablet, and mobile viewports.</p>
+      <p><code>26 pages in 7.22s</code> · <code>TypeScript</code> · <code>Playwright</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Brand & Visual System
+
+<p align="center">
+  <img src="./assets/brand-sheet.jpg" alt="Logismiko Labs Brand Identity & Color System" width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <strong>Logismiko Labs</strong> · <a href="mailto:logismikolabs@gmail.com">logismikolabs@gmail.com</a>
+</p>
