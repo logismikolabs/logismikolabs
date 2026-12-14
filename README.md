@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Logismiko Labs — Measured tools for shipping software." width="100%" />
+  <img src="./assets/banner.jpg" alt="Logismiko Labs: Measured tools for shipping software." width="100%" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 **Measured tools for shipping software.**  
-Logismiko Labs builds open-source engineering standards, CLI tools, and automation libraries designed for production verification—fast, measurable, and zero-fluff.
+Logismiko Labs builds open-source engineering standards, CLI tools, and automation libraries designed for production verification: fast, measurable, and zero-fluff.
 
 ---
 
@@ -27,7 +27,7 @@ Logismiko Labs builds open-source engineering standards, CLI tools, and automati
     <td width="33%" valign="top">
       <h3><a href="https://github.com/logismikolabs/screencap">screencap</a></h3>
       <p>Playwright-powered TypeScript library & CLI to auto-discover pages (link crawling, <code>sitemap.xml</code>, <code>robots.txt</code>) and capture screenshots across desktop, tablet, and mobile viewports.</p>
-      <p><code>26 pages in 7.22s</code> · <code>TypeScript</code> · <code>Playwright</code> · <a href="https://logismikolabs.github.io/screencap/">Docs</a></p>
+      <p><code>26 pages in 7.69s</code> · <code>TypeScript</code> · <code>Playwright</code> · <a href="https://logismikolabs.github.io/screencap/">Docs</a></p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/logismikolabs/screencheck">screencheck</a></h3>
