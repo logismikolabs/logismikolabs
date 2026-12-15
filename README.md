@@ -20,20 +20,27 @@ Logismiko Labs builds open-source engineering standards, CLI tools, and automati
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/logismikolabs/mobile-engineering-standards">mobile-engineering-standards</a></h3>
       <p><b>Small. Fast. Shipped.</b> Measurable production standards for Android and iOS apps: universal budgets, store rules (Play & App Store), and five stacks (Expo/RN, Capacitor, native Android, native iOS, Flutter).</p>
       <p><code>Budgets</code> · <code>CI Gates</code> · <code>5 Stacks</code> · <a href="https://logismikolabs.github.io/mobile-engineering-standards/">Docs</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/logismikolabs/screencap">screencap</a></h3>
       <p>Playwright-powered TypeScript library & CLI to auto-discover pages (link crawling, <code>sitemap.xml</code>, <code>robots.txt</code>) and capture screenshots across desktop, tablet, and mobile viewports.</p>
       <p><code>26 pages in 7.69s</code> · <code>TypeScript</code> · <code>Playwright</code> · <a href="https://logismikolabs.github.io/screencap/">Docs</a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/logismikolabs/screencheck">screencheck</a></h3>
       <p>Automated visual QA and consistency review for web apps: pairs <code>screencap</code> with zero-key local heuristics, baseline pixel diffing, and pluggable Vision LLMs.</p>
       <p><code>Heuristics</code> · <code>Vision LLMs</code> · <code>CI Gate</code> · <a href="https://logismikolabs.github.io/screencheck/">Docs</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/logismikolabs/pngtool">pngtool</a></h3>
+      <p>Pure-Node PNG decode/encode, 64-bit perceptual dHash, pixel diffing, and vertical tiling for screenshots. Zero dependencies, built on <code>node:zlib</code> and <code>node:crypto</code>.</p>
+      <p><code>Zero Deps</code> · <code>dHash</code> · <code>Pixel Diff</code> · <a href="https://logismikolabs.github.io/pngtool/">Docs</a></p>
     </td>
   </tr>
 </table>
