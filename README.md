@@ -56,5 +56,5 @@ Logismiko Labs builds open-source engineering standards, CLI tools, and automati
 ---
 
 <p align="center">
-  <strong>Logismiko Labs</strong> · <a href="mailto:logismikolabs@gmail.com">logismikolabs@gmail.com</a>
+  <strong>Logismiko Labs</strong> · <a href="mailto:logismikolabs@gmail.com">logismikolabs@gmail.com</a> · <a href="https://www.instagram.com/logismikolabs/">Instagram</a> · <a href="https://www.linkedin.com/company/logismikolabs">LinkedIn</a>
 </p>
