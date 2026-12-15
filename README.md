@@ -7,6 +7,7 @@
   <a href="https://github.com/logismikolabs/mobile-engineering-standards"><img src="https://img.shields.io/badge/Mobile_Standards-0F766E?style=for-the-badge" alt="Mobile Engineering Standards" /></a>
   <a href="https://github.com/logismikolabs/screencap"><img src="https://img.shields.io/badge/screencap-06B6D4?style=for-the-badge" alt="screencap" /></a>
   <a href="https://github.com/logismikolabs/screencheck"><img src="https://img.shields.io/badge/screencheck-0D9488?style=for-the-badge" alt="screencheck" /></a>
+  <a href="https://github.com/logismikolabs/pngtool"><img src="https://img.shields.io/badge/pngtool-0E7490?style=for-the-badge" alt="pngtool" /></a>
   <a href="mailto:logismikolabs@gmail.com"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Contact" /></a>
 </p>
 
