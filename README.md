@@ -47,8 +47,8 @@ Logismiko Labs builds open-source engineering standards, CLI tools, and automati
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/logismikolabs/web-design-system">web-design-system</a></h3>
-      <p>152 ready-to-use web components (forms, overlays, navigation, data display, layout, and page sections) in the Logismiko Labs design system. Zero dependencies, framework-free Custom Elements on brand tokens.</p>
-      <p><code>152 Components</code> · <code>Zero Deps</code> · <code>Tokens</code> · <a href="https://logismikolabs.github.io/web-design-system/">Docs</a></p>
+      <p>180 ready-to-use web components (forms, overlays, navigation, data display, layout, and page sections) in the Logismiko Labs design system. Zero dependencies, framework-free Custom Elements on brand tokens.</p>
+      <p><code>180 Components</code> · <code>Zero Deps</code> · <code>Tokens</code> · <a href="https://logismikolabs.github.io/web-design-system/">Docs</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/logismikolabs/mobile-engineering-standards">Mobile Engineering Standards (Action)</a></h3>
