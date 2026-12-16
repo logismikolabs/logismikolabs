@@ -8,6 +8,7 @@
   <a href="https://github.com/logismikolabs/screencap"><img src="https://img.shields.io/badge/screencap-06B6D4?style=for-the-badge" alt="screencap" /></a>
   <a href="https://github.com/logismikolabs/screencheck"><img src="https://img.shields.io/badge/screencheck-0D9488?style=for-the-badge" alt="screencheck" /></a>
   <a href="https://github.com/logismikolabs/pngtool"><img src="https://img.shields.io/badge/pngtool-0E7490?style=for-the-badge" alt="pngtool" /></a>
+  <a href="https://github.com/logismikolabs/web-design-system"><img src="https://img.shields.io/badge/web-design-system-0891B2?style=for-the-badge" alt="web-design-system" /></a>
   <a href="mailto:logismikolabs@gmail.com"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Contact" /></a>
 </p>
 
@@ -41,6 +42,18 @@ Logismiko Labs builds open-source engineering standards, CLI tools, and automati
       <h3><a href="https://github.com/logismikolabs/pngtool">pngtool</a></h3>
       <p>Pure-Node PNG decode/encode, 64-bit perceptual dHash, pixel diffing, and vertical tiling for screenshots. Zero dependencies, built on <code>node:zlib</code> and <code>node:crypto</code>.</p>
       <p><code>Zero Deps</code> · <code>dHash</code> · <code>Pixel Diff</code> · <a href="https://logismikolabs.github.io/pngtool/">Docs</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/logismikolabs/web-design-system">web-design-system</a></h3>
+      <p>152 ready-to-use web components (forms, overlays, navigation, data display, layout, and page sections) in the Logismiko Labs design system. Zero dependencies, framework-free Custom Elements on brand tokens.</p>
+      <p><code>152 Components</code> · <code>Zero Deps</code> · <code>Tokens</code> · <a href="https://logismikolabs.github.io/web-design-system/">Docs</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/logismikolabs/mobile-engineering-standards">Mobile Engineering Standards (Action)</a></h3>
+      <p>The MES doctor as a GitHub Marketplace action: one `uses:` line gates dependencies, assets, size, secrets, and permissions in CI, with a job-summary table and JSON report.</p>
+      <p><code>Marketplace</code> · <code>CI Gate</code> · <a href="https://github.com/marketplace/actions/mobile-engineering-standards-doctor">Listing</a></p>
     </td>
   </tr>
 </table>
