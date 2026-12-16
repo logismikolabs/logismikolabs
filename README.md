@@ -52,7 +52,7 @@ Logismiko Labs builds open-source engineering standards, CLI tools, and automati
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/logismikolabs/mobile-engineering-standards">Mobile Engineering Standards (Action)</a></h3>
-      <p>The MES doctor as a GitHub Marketplace action: one `uses:` line gates dependencies, assets, size, secrets, and permissions in CI, with a job-summary table and JSON report.</p>
+      <p>The MES doctor as a GitHub Marketplace action: one <code>uses:</code> line gates dependencies, assets, size, secrets, and permissions in CI, with a job-summary table and JSON report.</p>
       <p><code>Marketplace</code> · <code>CI Gate</code> · <a href="https://github.com/marketplace/actions/mobile-engineering-standards-doctor">Listing</a></p>
     </td>
   </tr>
@@ -69,5 +69,5 @@ Logismiko Labs builds open-source engineering standards, CLI tools, and automati
 ---
 
 <p align="center">
-  <strong>Logismiko Labs</strong> · <a href="mailto:logismikolabs@gmail.com">logismikolabs@gmail.com</a> · <a href="https://www.instagram.com/logismikolabs/">Instagram</a> · <a href="https://www.linkedin.com/company/logismikolabs">LinkedIn</a>
+  <strong>Logismiko Labs</strong> · <a href="./CODE_OF_CONDUCT.md">Code of Conduct</a> · <a href="mailto:logismikolabs@gmail.com">logismikolabs@gmail.com</a> · <a href="https://www.instagram.com/logismikolabs/">Instagram</a> · <a href="https://www.linkedin.com/company/logismikolabs">LinkedIn</a>
 </p>
